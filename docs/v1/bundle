@@ -1,0 +1,472 @@
+{
+ "news": [],
+ "swimmers": [
+  {
+   "id": "marchand",
+   "name": "Léon Marchand",
+   "country": "FRA",
+   "note": "Record du monde du 200 m 4 nages en petit bassin, 1:46.98, le 1er décembre à Pékin. Premier titre européen sur 200 m papillon en août."
+  },
+  {
+   "id": "grousset",
+   "name": "Maxime Grousset",
+   "country": "FRA",
+   "note": "Cinq titres et une médaille d’argent aux championnats de France élite en petit bassin. En finale du 50 m papillon à Pékin."
+  },
+  {
+   "id": "moluh",
+   "name": "Mary-Ambre Moluh",
+   "country": "FRA",
+   "note": "Record d’Europe du 100 m dos en 57.94 aux Européens de Paris."
+  },
+  {
+   "id": "gastaldello",
+   "name": "Béryl Gastaldello",
+   "country": "FRA",
+   "note": "Record de France du 100 m dos en petit bassin, 55.66, et six médailles mondiales dans ce bassin."
+  },
+  {
+   "id": "douglass",
+   "name": "Kate Douglass",
+   "country": "USA",
+   "note": "Record du monde du 50 m nage libre en 23.19 (15 août) et du 200 m 4 nages en petit bassin, 2:00.55 (1er décembre)."
+  },
+  {
+   "id": "gwalsh",
+   "name": "Gretchen Walsh",
+   "country": "USA",
+   "note": "Record du monde du 100 m papillon en 54.33 (2 mai) et du 50 m papillon en petit bassin, 23.62."
+  },
+  {
+   "id": "mcintosh",
+   "name": "Summer McIntosh",
+   "country": "CAN",
+   "note": "Record du monde du 200 m papillon en 2:01.65, le 5 juillet. Son record du 400 m nage libre en petit bassin a été battu à Pékin."
+  },
+  {
+   "id": "pallister",
+   "name": "Lani Pallister",
+   "country": "AUS",
+   "note": "Record du monde du 400 m nage libre en petit bassin, 3:49.35, à Pékin."
+  },
+  {
+   "id": "liebmann",
+   "name": "Johannes Liebmann",
+   "country": "GER",
+   "note": "Record du monde du 1500 m nage libre, 14:26.79, à 19 ans."
+  },
+  {
+   "id": "kornev",
+   "name": "Egor Kornev",
+   "country": "RUS",
+   "note": "Records du monde en petit bassin sur 100 m nage libre (44.84) et 50 m papillon (21.28)."
+  },
+  {
+   "id": "curtis",
+   "name": "Sara Curtis",
+   "country": "ITA",
+   "note": "Deux records du monde du 50 m dos, dont 26.56 le 13 août."
+  },
+  {
+   "id": "steenbergen",
+   "name": "Marrit Steenbergen",
+   "country": "NED",
+   "note": "Record du monde du 100 m nage libre en 51.68, le 27 juin."
+  },
+  {
+   "id": "ohashi",
+   "name": "Shin Ohashi",
+   "country": "JPN",
+   "note": "Record du monde du 200 m brasse en 2:04.83, le 24 septembre."
+  },
+  {
+   "id": "mcevoy",
+   "name": "Cam McEvoy",
+   "country": "AUS",
+   "note": "Record du monde du 50 m nage libre en 20.88, le 20 mars."
+  },
+  {
+   "id": "matsushita",
+   "name": "Tomoyuki Matsushita",
+   "country": "JPN",
+   "note": "Record du monde du 400 m 4 nages en petit bassin, 3:54.33, et record d’Asie du 200 m 4 nages à Pékin."
+  },
+  {
+   "id": "coetze",
+   "name": "Pieter Coetze",
+   "country": "RSA",
+   "note": "Record du monde du 50 m dos en petit bassin, 22.09, et record des championnats du 100 m dos à Pékin."
+  },
+  {
+   "id": "short",
+   "name": "Sam Short",
+   "country": "AUS",
+   "note": "Or sur 1500 m nage libre à Pékin en 14:09.38, record d’Océanie."
+  }
+ ],
+ "records": [
+  {
+   "id": "rm-2026-03-20-0",
+   "date": "2026-03-20",
+   "event": "50 m nage libre",
+   "name": "Cam McEvoy",
+   "country": "AUS",
+   "time": "20.88",
+   "basin": 50,
+   "gender": "H",
+   "swimmerId": "mcevoy"
+  },
+  {
+   "id": "rm-2026-05-02-1",
+   "date": "2026-05-02",
+   "event": "100 m papillon",
+   "name": "Gretchen Walsh",
+   "country": "USA",
+   "time": "54.33",
+   "basin": 50,
+   "gender": "F",
+   "swimmerId": "gwalsh"
+  },
+  {
+   "id": "rm-2026-06-19-2",
+   "date": "2026-06-19",
+   "event": "50 m nage libre",
+   "name": "Kate Douglass",
+   "country": "USA",
+   "time": "23.59",
+   "basin": 50,
+   "gender": "F",
+   "swimmerId": "douglass"
+  },
+  {
+   "id": "rm-2026-06-27-3",
+   "date": "2026-06-27",
+   "event": "100 m nage libre",
+   "name": "Marrit Steenbergen",
+   "country": "NED",
+   "time": "51.68",
+   "basin": 50,
+   "gender": "F",
+   "swimmerId": "steenbergen"
+  },
+  {
+   "id": "rm-2026-06-28-4",
+   "date": "2026-06-28",
+   "event": "50 m nage libre",
+   "name": "Gretchen Walsh",
+   "country": "USA",
+   "time": "23.55",
+   "basin": 50,
+   "gender": "F",
+   "swimmerId": "gwalsh"
+  },
+  {
+   "id": "rm-2026-07-05-5",
+   "date": "2026-07-05",
+   "event": "200 m papillon",
+   "name": "Summer McIntosh",
+   "country": "CAN",
+   "time": "2:01.65",
+   "basin": 50,
+   "gender": "F",
+   "swimmerId": "mcintosh"
+  },
+  {
+   "id": "rm-2026-08-12-6",
+   "date": "2026-08-12",
+   "event": "50 m dos",
+   "name": "Sara Curtis",
+   "country": "ITA",
+   "time": "26.63",
+   "basin": 50,
+   "gender": "F",
+   "swimmerId": "curtis"
+  },
+  {
+   "id": "rm-2026-08-12-7",
+   "date": "2026-08-12",
+   "event": "4×100 m 4 nages mixte",
+   "name": "États-Unis",
+   "country": "USA",
+   "time": "3:36.70",
+   "basin": 50,
+   "gender": "X",
+   "relayTeam": "Modglin, Mathias, Walsh, Douglass"
+  },
+  {
+   "id": "rm-2026-08-13-8",
+   "date": "2026-08-13",
+   "event": "50 m dos",
+   "name": "Sara Curtis",
+   "country": "ITA",
+   "time": "26.56",
+   "basin": 50,
+   "gender": "F",
+   "swimmerId": "curtis"
+  },
+  {
+   "id": "rm-2026-08-15-9",
+   "date": "2026-08-15",
+   "event": "50 m nage libre",
+   "name": "Kate Douglass",
+   "country": "USA",
+   "time": "23.49",
+   "basin": 50,
+   "gender": "F",
+   "swimmerId": "douglass"
+  },
+  {
+   "id": "rm-2026-08-15-10",
+   "date": "2026-08-15",
+   "event": "50 m nage libre",
+   "name": "Kate Douglass",
+   "country": "USA",
+   "time": "23.19",
+   "basin": 50,
+   "gender": "F",
+   "swimmerId": "douglass"
+  },
+  {
+   "id": "rm-2026-08-15-11",
+   "date": "2026-08-15",
+   "event": "1500 m nage libre",
+   "name": "Johannes Liebmann",
+   "country": "GER",
+   "time": "14:26.79",
+   "basin": 50,
+   "gender": "H",
+   "swimmerId": "liebmann"
+  },
+  {
+   "id": "rm-2026-09-24-12",
+   "date": "2026-09-24",
+   "event": "200 m brasse",
+   "name": "Shin Ohashi",
+   "country": "JPN",
+   "time": "2:04.83",
+   "basin": 50,
+   "gender": "H",
+   "swimmerId": "ohashi"
+  },
+  {
+   "id": "rm-2026-10-02-13",
+   "date": "2026-10-02",
+   "event": "100 m nage libre",
+   "name": "Egor Kornev",
+   "country": "RUS",
+   "time": "44.84",
+   "basin": 25,
+   "gender": "H",
+   "swimmerId": "kornev"
+  },
+  {
+   "id": "rm-2026-10-09-14",
+   "date": "2026-10-09",
+   "event": "50 m dos",
+   "name": "Pieter Coetze",
+   "country": "RSA",
+   "time": "22.09",
+   "basin": 25,
+   "gender": "H",
+   "swimmerId": "coetze"
+  },
+  {
+   "id": "rm-2026-10-10-15",
+   "date": "2026-10-10",
+   "event": "50 m papillon",
+   "name": "Egor Kornev",
+   "country": "RUS",
+   "time": "21.28",
+   "basin": 25,
+   "gender": "H",
+   "swimmerId": "kornev"
+  },
+  {
+   "id": "rm-2026-10-11-16",
+   "date": "2026-10-11",
+   "event": "400 m 4 nages",
+   "name": "Tomoyuki Matsushita",
+   "country": "JPN",
+   "time": "3:54.33",
+   "basin": 25,
+   "gender": "H",
+   "swimmerId": "matsushita"
+  },
+  {
+   "id": "rm-2026-12-01-17",
+   "date": "2026-12-01",
+   "event": "200 m 4 nages",
+   "name": "Léon Marchand",
+   "country": "FRA",
+   "time": "1:46.98",
+   "basin": 25,
+   "gender": "H",
+   "swimmerId": "marchand",
+   "previous": "1:48.88"
+  },
+  {
+   "id": "rm-2026-12-01-18",
+   "date": "2026-12-01",
+   "event": "4×100 m nage libre",
+   "name": "États-Unis",
+   "country": "USA",
+   "time": "3:01.33",
+   "basin": 25,
+   "gender": "H",
+   "previous": "3:01.66"
+  },
+  {
+   "id": "rm-2026-12-01-19",
+   "date": "2026-12-01",
+   "event": "400 m nage libre",
+   "name": "Lani Pallister",
+   "country": "AUS",
+   "time": "3:49.35",
+   "basin": 25,
+   "gender": "F",
+   "swimmerId": "pallister",
+   "previous": "3:50.25"
+  },
+  {
+   "id": "rm-2026-12-01-20",
+   "date": "2026-12-01",
+   "event": "50 m papillon",
+   "name": "Gretchen Walsh",
+   "country": "USA",
+   "time": "23.62",
+   "basin": 25,
+   "gender": "F",
+   "swimmerId": "gwalsh",
+   "previous": "23.72"
+  },
+  {
+   "id": "rm-2026-12-01-21",
+   "date": "2026-12-01",
+   "event": "200 m 4 nages",
+   "name": "Kate Douglass",
+   "country": "USA",
+   "time": "2:00.55",
+   "basin": 25,
+   "gender": "F",
+   "swimmerId": "douglass"
+  },
+  {
+   "id": "rm-2026-12-01-22",
+   "date": "2026-12-01",
+   "event": "4×100 m nage libre",
+   "name": "États-Unis",
+   "country": "USA",
+   "time": "3:21.14",
+   "basin": 25,
+   "gender": "F"
+  }
+ ],
+ "results": [],
+ "calendar": [
+  {
+   "id": "pek",
+   "start": "2026-12-01",
+   "end": "2026-12-06",
+   "name": "Championnats du monde en petit bassin",
+   "discipline": "natation",
+   "where": "Pékin, Chine",
+   "note": "18e édition, bassin de 25 m. Plus de 1 000 athlètes de plus de 200 pays sont attendus."
+  },
+  {
+   "id": "b-dive",
+   "start": "2027-06-26",
+   "end": "2027-07-04",
+   "name": "Championnats du monde de plongeon",
+   "discipline": "plongeon",
+   "where": "Budapest, Hongrie"
+  },
+  {
+   "id": "b-wp",
+   "start": "2027-06-26",
+   "end": "2027-07-09",
+   "name": "Championnats du monde de water-polo",
+   "discipline": "water-polo",
+   "where": "Budapest, Hongrie"
+  },
+  {
+   "id": "b-mas-art",
+   "start": "2027-06-26",
+   "end": "2027-06-30",
+   "name": "Masters, natation artistique",
+   "discipline": "artistique",
+   "where": "Budapest, Hongrie",
+   "note": "Championnats du monde Masters."
+  },
+  {
+   "id": "b-mas-ow",
+   "start": "2027-06-29",
+   "end": "2027-06-30",
+   "name": "Masters, eau libre",
+   "discipline": "eau-libre",
+   "where": "Budapest, Hongrie",
+   "note": "Championnats du monde Masters."
+  },
+  {
+   "id": "b-ow",
+   "start": "2027-07-03",
+   "end": "2027-07-08",
+   "name": "Championnats du monde en eau libre",
+   "discipline": "eau-libre",
+   "where": "Budapest, Hongrie"
+  },
+  {
+   "id": "b-mas-nat",
+   "start": "2027-07-03",
+   "end": "2027-07-09",
+   "name": "Masters, natation",
+   "discipline": "natation",
+   "where": "Budapest, Hongrie",
+   "note": "Championnats du monde Masters."
+  },
+  {
+   "id": "b-mas-dive",
+   "start": "2027-07-05",
+   "end": "2027-07-10",
+   "name": "Masters, plongeon",
+   "discipline": "plongeon",
+   "where": "Budapest, Hongrie",
+   "note": "Championnats du monde Masters."
+  },
+  {
+   "id": "b-hd",
+   "start": "2027-07-08",
+   "end": "2027-07-11",
+   "name": "Championnats du monde de plongeon de haut vol",
+   "discipline": "plongeon",
+   "where": "Budapest, Hongrie"
+  },
+  {
+   "id": "bud-nat",
+   "start": "2027-07-10",
+   "end": "2027-07-18",
+   "name": "Championnats du monde de natation",
+   "discipline": "natation",
+   "where": "Budapest, MVM Dome",
+   "note": "Le grand rendez-vous de la saison 2027.",
+   "flagship": true
+  },
+  {
+   "id": "b-art",
+   "start": "2027-07-10",
+   "end": "2027-07-17",
+   "name": "Championnats du monde de natation artistique",
+   "discipline": "artistique",
+   "where": "Budapest, Hongrie"
+  },
+  {
+   "id": "b-mas-wp",
+   "start": "2027-07-11",
+   "end": "2027-07-17",
+   "name": "Masters, water-polo",
+   "discipline": "water-polo",
+   "where": "Budapest, Hongrie",
+   "note": "Championnats du monde Masters."
+  }
+ ],
+ "updatedAt": "2026-12-02"
+}

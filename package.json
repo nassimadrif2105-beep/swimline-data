@@ -1,0 +1,7 @@
+{
+  "name": "swimline-data",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node scripts/build.mjs", "test": "node test/parse.test.mjs" },
+  "dependencies": { "cheerio": "1.0.0" }
+}
