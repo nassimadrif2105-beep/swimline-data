@@ -1,0 +1,32 @@
+name: Mise à jour des données
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch: {}
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npm test
+      - run: node scripts/build.mjs
+      - name: Proposer le changement
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- docs; then echo "Rien à proposer."; exit 0; fi
+          git config user.name "swimline-bot"
+          git config user.email "swimline-bot@users.noreply.github.com"
+          BRANCH="maj-donnees-$(date +%Y-%m-%d)"
+          git checkout -B "$BRANCH"
+          git add docs
+          git commit -m "Mise à jour des records"
+          git push --force origin "$BRANCH"
+          gh pr create --base main --head "$BRANCH" --title "Records à vérifier ($(date +%Y-%m-%d))" --body "Vérifie les records dans Files changed, puis clique sur Merge pull request pour les publier. Sinon ferme cette demande." || echo "Demande déjà ouverte."
