@@ -11,7 +11,7 @@ const base = JSON.parse(await readFile(new URL('../data/base.json', import.meta.
 let previous = null;
 try { previous = JSON.parse(await readFile(OUT, 'utf8')); } catch { /* première fois */ }
 
-const res = fetch(WIKI_URL, { headers: { 'User-Agent': 'SwimLineDataBot/1.0 (projet personnel; contact: voir le dépôt GitHub)' } });
+const res = await fetch(WIKI_URL, { headers: { 'User-Agent': 'SwimLineDataBot/1.0 (projet personnel; contact: voir le dépôt GitHub)' } });
 if (!res.ok) throw new Error(`Wikipédia a répondu ${res.status}.`);
 const json = await res.json();
 const html = json?.parse?.text;
