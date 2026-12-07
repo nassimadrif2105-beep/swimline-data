@@ -14,8 +14,13 @@ export const COUNTRIES = {
   Croatia: 'CRO', Denmark: 'DEN', France: 'FRA', Germany: 'GER', 'Great Britain': 'GBR', Hungary: 'HUN',
   Iceland: 'ISL', Italy: 'ITA', Japan: 'JPN', Lithuania: 'LTU', Netherlands: 'NED', 'New Zealand': 'NZL',
   Poland: 'POL', Romania: 'ROU', Russia: 'RUS', 'South Africa': 'RSA', 'South Korea': 'KOR', Spain: 'ESP',
-  Sweden: 'SWE', Switzerland: 'SUI', Tunisia: 'TUN', 'United States': 'USA', Ukraine: 'UKR', Zimbabwe: 'ZIM',
-  Belarus: 'BLR', Serbia: 'SRB', Greece: 'GRE', Norway: 'NOR', Finland: 'FIN', Ireland: 'IRL', 'Hong Kong': 'HKG',
+  Sweden: 'SWE', Switzerland: 'SUI', Tunisia: 'TUN', Turkey: 'TUR', Estonia: 'EST', Czechia: 'CZE',
+  'Czech Republic': 'CZE', Slovakia: 'SVK', Slovenia: 'SLO', Portugal: 'POR', Belgium: 'BEL', Israel: 'ISR',
+  Singapore: 'SGP', Thailand: 'THA', India: 'IND', Mexico: 'MEX', Argentina: 'ARG', Colombia: 'COL',
+  Venezuela: 'VEN', Cuba: 'CUB', Kazakhstan: 'KAZ', Uzbekistan: 'UZB', Bulgaria: 'BUL', Latvia: 'LAT',
+  Luxembourg: 'LUX', Moldova: 'MDA', Malta: 'MLT', Cyprus: 'CYP', 'United States': 'USA', Ukraine: 'UKR',
+  Zimbabwe: 'ZIM', Belarus: 'BLR', Serbia: 'SRB', Greece: 'GRE', Norway: 'NOR', Finland: 'FIN',
+  Ireland: 'IRL', 'Hong Kong': 'HKG',
 };
 
 const STROKES = [
@@ -58,7 +63,7 @@ function clean(s) {
 }
 
 function norm(s) {
-  return s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+  return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 }
 
 /** Cherche un nageur déjà connu de l'application (même pays, même nom de famille). */
@@ -85,18 +90,18 @@ export function parseRecords(html, { year, swimmers = [] }) {
     const rows = $(tables[ti]).find('tr').toArray();
     let seen = 0;
     rows.forEach((tr) => {
-      const cells = $(tr).children('td').toArray();
-      if (cells.length === 0) return; // ligne d'en-tête
+      if ($(tr).children('td').length === 0) return; // ligne d'en-tête (que des <th>)
+      const cells = $(tr).children('td, th').toArray();
       if (cells.length < 8) throw new Error(`Tableau ${ti + 1} : ligne à ${cells.length} colonnes (8 attendues au moins).`);
       seen += 1;
       const text = (i) => clean($(cells[i]).text());
-      const event = translateEvent(text(0), spec.gender === 'X');
       const date = parseDate(text(5));
+      if (!date.startsWith(String(year))) return; // « Records 2026 » : seulement ceux de l'année
+      const event = translateEvent(text(0), spec.gender === 'X');
       const nation = text(4);
       const country = COUNTRIES[nation];
       if (!country) throw new Error(`Pays inconnu : « ${nation} » (à ajouter dans COUNTRIES).`);
       const time = parseTime(text(1));
-      if (!date.startsWith(String(year))) return; // « Records 2026 » : seulement ceux de l'année
       const isRelay = /×|x\s*\d/i.test(text(0));
       let name = text(3);
       const rec = { id: '', date, event, name: '', country, time, basin: spec.basin, gender: spec.gender };
