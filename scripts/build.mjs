@@ -4,14 +4,14 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { parseRecords } from './parse.mjs';
 
 const PAGE = 'List_of_world_records_in_swimming';
-const URL = `https://en.wikipedia.org/w/api.php?action=parse&page=${PAGE}&prop=text&format=json&formatversion=2&redirects=1`;
+const WIKI_URL = `https://en.wikipedia.org/w/api.php?action=parse&page=${PAGE}&prop=text&format=json&formatversion=2&redirects=1`;
 const OUT = new URL('../docs/v1/bundle', import.meta.url);
 
 const base = JSON.parse(await readFile(new URL('../data/base.json', import.meta.url), 'utf8'));
 let previous = null;
 try { previous = JSON.parse(await readFile(OUT, 'utf8')); } catch { /* première fois */ }
 
-const res = await fetch(URL, { headers: { 'User-Agent': 'SwimLineDataBot/1.0 (projet personnel; contact: voir le dépôt GitHub)' } });
+const res = fetch(WIKI_URL, { headers: { 'User-Agent': 'SwimLineDataBot/1.0 (projet personnel; contact: voir le dépôt GitHub)' } });
 if (!res.ok) throw new Error(`Wikipédia a répondu ${res.status}.`);
 const json = await res.json();
 const html = json?.parse?.text;
