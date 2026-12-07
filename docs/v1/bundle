@@ -109,7 +109,7 @@
    "id": "rm-2026-03-20-0",
    "date": "2026-03-20",
    "event": "50 m nage libre",
-   "name": "Cam McEvoy",
+   "name": "Cameron McEvoy",
    "country": "AUS",
    "time": "20.88",
    "basin": 50,
@@ -128,18 +128,7 @@
    "swimmerId": "gwalsh"
   },
   {
-   "id": "rm-2026-06-19-2",
-   "date": "2026-06-19",
-   "event": "50 m nage libre",
-   "name": "Kate Douglass",
-   "country": "USA",
-   "time": "23.59",
-   "basin": 50,
-   "gender": "F",
-   "swimmerId": "douglass"
-  },
-  {
-   "id": "rm-2026-06-27-3",
+   "id": "rm-2026-06-27-2",
    "date": "2026-06-27",
    "event": "100 m nage libre",
    "name": "Marrit Steenbergen",
@@ -150,18 +139,7 @@
    "swimmerId": "steenbergen"
   },
   {
-   "id": "rm-2026-06-28-4",
-   "date": "2026-06-28",
-   "event": "50 m nage libre",
-   "name": "Gretchen Walsh",
-   "country": "USA",
-   "time": "23.55",
-   "basin": 50,
-   "gender": "F",
-   "swimmerId": "gwalsh"
-  },
-  {
-   "id": "rm-2026-07-05-5",
+   "id": "rm-2026-07-05-3",
    "date": "2026-07-05",
    "event": "200 m papillon",
    "name": "Summer McIntosh",
@@ -172,18 +150,7 @@
    "swimmerId": "mcintosh"
   },
   {
-   "id": "rm-2026-08-12-6",
-   "date": "2026-08-12",
-   "event": "50 m dos",
-   "name": "Sara Curtis",
-   "country": "ITA",
-   "time": "26.63",
-   "basin": 50,
-   "gender": "F",
-   "swimmerId": "curtis"
-  },
-  {
-   "id": "rm-2026-08-12-7",
+   "id": "rm-2026-08-12-4",
    "date": "2026-08-12",
    "event": "4×100 m 4 nages mixte",
    "name": "États-Unis",
@@ -191,10 +158,10 @@
    "time": "3:36.70",
    "basin": 50,
    "gender": "X",
-   "relayTeam": "Modglin, Mathias, Walsh, Douglass"
+   "relayTeam": "Douglass"
   },
   {
-   "id": "rm-2026-08-13-8",
+   "id": "rm-2026-08-13-5",
    "date": "2026-08-13",
    "event": "50 m dos",
    "name": "Sara Curtis",
@@ -205,29 +172,7 @@
    "swimmerId": "curtis"
   },
   {
-   "id": "rm-2026-08-15-9",
-   "date": "2026-08-15",
-   "event": "50 m nage libre",
-   "name": "Kate Douglass",
-   "country": "USA",
-   "time": "23.49",
-   "basin": 50,
-   "gender": "F",
-   "swimmerId": "douglass"
-  },
-  {
-   "id": "rm-2026-08-15-10",
-   "date": "2026-08-15",
-   "event": "50 m nage libre",
-   "name": "Kate Douglass",
-   "country": "USA",
-   "time": "23.19",
-   "basin": 50,
-   "gender": "F",
-   "swimmerId": "douglass"
-  },
-  {
-   "id": "rm-2026-08-15-11",
+   "id": "rm-2026-08-15-6",
    "date": "2026-08-15",
    "event": "1500 m nage libre",
    "name": "Johannes Liebmann",
@@ -238,7 +183,18 @@
    "swimmerId": "liebmann"
   },
   {
-   "id": "rm-2026-09-24-12",
+   "id": "rm-2026-08-15-7",
+   "date": "2026-08-15",
+   "event": "50 m nage libre",
+   "name": "Kate Douglass",
+   "country": "USA",
+   "time": "23.19",
+   "basin": 50,
+   "gender": "F",
+   "swimmerId": "douglass"
+  },
+  {
+   "id": "rm-2026-09-24-8",
    "date": "2026-09-24",
    "event": "200 m brasse",
    "name": "Shin Ohashi",
@@ -249,29 +205,7 @@
    "swimmerId": "ohashi"
   },
   {
-   "id": "rm-2026-10-02-13",
-   "date": "2026-10-02",
-   "event": "100 m nage libre",
-   "name": "Egor Kornev",
-   "country": "RUS",
-   "time": "44.84",
-   "basin": 25,
-   "gender": "H",
-   "swimmerId": "kornev"
-  },
-  {
-   "id": "rm-2026-10-09-14",
-   "date": "2026-10-09",
-   "event": "50 m dos",
-   "name": "Pieter Coetze",
-   "country": "RSA",
-   "time": "22.09",
-   "basin": 25,
-   "gender": "H",
-   "swimmerId": "coetze"
-  },
-  {
-   "id": "rm-2026-10-10-15",
+   "id": "rm-2026-10-10-9",
    "date": "2026-10-10",
    "event": "50 m papillon",
    "name": "Egor Kornev",
@@ -282,18 +216,17 @@
    "swimmerId": "kornev"
   },
   {
-   "id": "rm-2026-10-11-16",
-   "date": "2026-10-11",
-   "event": "400 m 4 nages",
-   "name": "Tomoyuki Matsushita",
-   "country": "JPN",
-   "time": "3:54.33",
+   "id": "rm-2026-10-30-10",
+   "date": "2026-10-30",
+   "event": "100 m nage libre",
+   "name": "Jack Alexy",
+   "country": "USA",
+   "time": "44.64",
    "basin": 25,
-   "gender": "H",
-   "swimmerId": "matsushita"
+   "gender": "H"
   },
   {
-   "id": "rm-2026-12-01-17",
+   "id": "rm-2026-12-01-11",
    "date": "2026-12-01",
    "event": "200 m 4 nages",
    "name": "Léon Marchand",
@@ -301,46 +234,10 @@
    "time": "1:46.98",
    "basin": 25,
    "gender": "H",
-   "swimmerId": "marchand",
-   "previous": "1:48.88"
+   "swimmerId": "marchand"
   },
   {
-   "id": "rm-2026-12-01-18",
-   "date": "2026-12-01",
-   "event": "4×100 m nage libre",
-   "name": "États-Unis",
-   "country": "USA",
-   "time": "3:01.33",
-   "basin": 25,
-   "gender": "H",
-   "previous": "3:01.66"
-  },
-  {
-   "id": "rm-2026-12-01-19",
-   "date": "2026-12-01",
-   "event": "400 m nage libre",
-   "name": "Lani Pallister",
-   "country": "AUS",
-   "time": "3:49.35",
-   "basin": 25,
-   "gender": "F",
-   "swimmerId": "pallister",
-   "previous": "3:50.25"
-  },
-  {
-   "id": "rm-2026-12-01-20",
-   "date": "2026-12-01",
-   "event": "50 m papillon",
-   "name": "Gretchen Walsh",
-   "country": "USA",
-   "time": "23.62",
-   "basin": 25,
-   "gender": "F",
-   "swimmerId": "gwalsh",
-   "previous": "23.72"
-  },
-  {
-   "id": "rm-2026-12-01-21",
+   "id": "rm-2026-12-01-12",
    "date": "2026-12-01",
    "event": "200 m 4 nages",
    "name": "Kate Douglass",
@@ -351,14 +248,283 @@
    "swimmerId": "douglass"
   },
   {
-   "id": "rm-2026-12-01-22",
+   "id": "rm-2026-12-01-13",
+   "date": "2026-12-01",
+   "event": "4×100 m nage libre",
+   "name": "États-Unis",
+   "country": "USA",
+   "time": "3:01.33",
+   "basin": 25,
+   "gender": "H",
+   "relayTeam": "Alexy"
+  },
+  {
+   "id": "rm-2026-12-01-14",
    "date": "2026-12-01",
    "event": "4×100 m nage libre",
    "name": "États-Unis",
    "country": "USA",
    "time": "3:21.14",
    "basin": 25,
+   "gender": "F",
+   "relayTeam": "Douglass"
+  },
+  {
+   "id": "rm-2026-12-01-15",
+   "date": "2026-12-01",
+   "event": "400 m nage libre",
+   "name": "Lani Pallister",
+   "country": "AUS",
+   "time": "3:49.35",
+   "basin": 25,
+   "gender": "F",
+   "swimmerId": "pallister"
+  },
+  {
+   "id": "rm-2026-12-01-16",
+   "date": "2026-12-01",
+   "event": "50 m papillon",
+   "name": "Gretchen Walsh",
+   "country": "USA",
+   "time": "23.62",
+   "basin": 25,
+   "gender": "F",
+   "swimmerId": "gwalsh"
+  },
+  {
+   "id": "rm-2026-12-02-17",
+   "date": "2026-12-02",
+   "event": "100 m brasse",
+   "name": "Van Mathias",
+   "country": "USA",
+   "time": "54.78",
+   "basin": 25,
+   "gender": "H"
+  },
+  {
+   "id": "rm-2026-12-02-18",
+   "date": "2026-12-02",
+   "event": "100 m brasse",
+   "name": "Tang Qianting",
+   "country": "CHN",
+   "time": "1:02.17",
+   "basin": 25,
    "gender": "F"
+  },
+  {
+   "id": "rm-2026-12-02-19",
+   "date": "2026-12-02",
+   "event": "100 m dos",
+   "name": "Pieter Coetze",
+   "country": "RSA",
+   "time": "47.89",
+   "basin": 25,
+   "gender": "H",
+   "swimmerId": "coetze"
+  },
+  {
+   "id": "rm-2026-12-02-20",
+   "date": "2026-12-02",
+   "event": "100 m dos",
+   "name": "Claire Curzan",
+   "country": "USA",
+   "time": "53.63",
+   "basin": 25,
+   "gender": "F"
+  },
+  {
+   "id": "rm-2026-12-02-21",
+   "date": "2026-12-02",
+   "event": "4×50 m 4 nages mixte",
+   "name": "États-Unis",
+   "country": "USA",
+   "time": "1:33.20",
+   "basin": 25,
+   "gender": "X",
+   "relayTeam": "Douglass"
+  },
+  {
+   "id": "rm-2026-12-02-22",
+   "date": "2026-12-02",
+   "event": "800 m nage libre",
+   "name": "Lani Pallister",
+   "country": "AUS",
+   "time": "7:51.70",
+   "basin": 25,
+   "gender": "F",
+   "swimmerId": "pallister"
+  },
+  {
+   "id": "rm-2026-12-03-23",
+   "date": "2026-12-03",
+   "event": "100 m nage libre",
+   "name": "Kate Douglass",
+   "country": "USA",
+   "time": "49.47",
+   "basin": 25,
+   "gender": "F",
+   "swimmerId": "douglass"
+  },
+  {
+   "id": "rm-2026-12-03-24",
+   "date": "2026-12-03",
+   "event": "200 m papillon",
+   "name": "Léon Marchand",
+   "country": "FRA",
+   "time": "1:46.30",
+   "basin": 25,
+   "gender": "H",
+   "swimmerId": "marchand"
+  },
+  {
+   "id": "rm-2026-12-03-25",
+   "date": "2026-12-03",
+   "event": "4×200 m nage libre",
+   "name": "États-Unis",
+   "country": "USA",
+   "time": "7:27.66",
+   "basin": 25,
+   "gender": "F",
+   "relayTeam": "Manuel"
+  },
+  {
+   "id": "rm-2026-12-03-26",
+   "date": "2026-12-03",
+   "event": "400 m nage libre",
+   "name": "Zhang Zhanshuo",
+   "country": "CHN",
+   "time": "3:31.81",
+   "basin": 25,
+   "gender": "H"
+  },
+  {
+   "id": "rm-2026-12-03-27",
+   "date": "2026-12-03",
+   "event": "50 m dos",
+   "name": "Claire Curzan",
+   "country": "USA",
+   "time": "25.03",
+   "basin": 25,
+   "gender": "F"
+  },
+  {
+   "id": "rm-2026-12-04-28",
+   "date": "2026-12-04",
+   "event": "200 m nage libre",
+   "name": "Léon Marchand",
+   "country": "FRA",
+   "time": "1:38.42",
+   "basin": 25,
+   "gender": "H",
+   "swimmerId": "marchand"
+  },
+  {
+   "id": "rm-2026-12-04-29",
+   "date": "2026-12-04",
+   "event": "4×200 m nage libre",
+   "name": "États-Unis",
+   "country": "USA",
+   "time": "6:38.39",
+   "basin": 25,
+   "gender": "H",
+   "relayTeam": "Guiliano"
+  },
+  {
+   "id": "rm-2026-12-04-30",
+   "date": "2026-12-04",
+   "event": "4×50 m nage libre mixte",
+   "name": "États-Unis",
+   "country": "USA",
+   "time": "1:26.03",
+   "basin": 25,
+   "gender": "X",
+   "relayTeam": "Clark"
+  },
+  {
+   "id": "rm-2026-12-04-31",
+   "date": "2026-12-04",
+   "event": "50 m dos",
+   "name": "Pieter Coetze",
+   "country": "RSA",
+   "time": "22.02",
+   "basin": 25,
+   "gender": "H",
+   "swimmerId": "coetze"
+  },
+  {
+   "id": "rm-2026-12-05-32",
+   "date": "2026-12-05",
+   "event": "4×100 m 4 nages mixte",
+   "name": "États-Unis",
+   "country": "USA",
+   "time": "3:24.88",
+   "basin": 25,
+   "gender": "X",
+   "relayTeam": "Douglass"
+  },
+  {
+   "id": "rm-2026-12-05-33",
+   "date": "2026-12-05",
+   "event": "400 m 4 nages",
+   "name": "Léon Marchand",
+   "country": "FRA",
+   "time": "3:52.23",
+   "basin": 25,
+   "gender": "H",
+   "swimmerId": "marchand"
+  },
+  {
+   "id": "rm-2026-12-06-34",
+   "date": "2026-12-06",
+   "event": "200 m dos",
+   "name": "Hubert Kós",
+   "country": "HUN",
+   "time": "1:44.40",
+   "basin": 25,
+   "gender": "H"
+  },
+  {
+   "id": "rm-2026-12-06-35",
+   "date": "2026-12-06",
+   "event": "200 m dos",
+   "name": "Claire Curzan",
+   "country": "USA",
+   "time": "1:56.85",
+   "basin": 25,
+   "gender": "F"
+  },
+  {
+   "id": "rm-2026-12-06-36",
+   "date": "2026-12-06",
+   "event": "4×100 m 4 nages",
+   "name": "États-Unis",
+   "country": "USA",
+   "time": "3:14.79",
+   "basin": 25,
+   "gender": "H",
+   "relayTeam": "Alexy"
+  },
+  {
+   "id": "rm-2026-12-06-37",
+   "date": "2026-12-06",
+   "event": "4×100 m 4 nages",
+   "name": "États-Unis",
+   "country": "USA",
+   "time": "3:37.97",
+   "basin": 25,
+   "gender": "F",
+   "relayTeam": "Clark"
+  },
+  {
+   "id": "rm-2026-12-06-38",
+   "date": "2026-12-06",
+   "event": "50 m nage libre",
+   "name": "Kate Douglass",
+   "country": "USA",
+   "time": "22.57",
+   "basin": 25,
+   "gender": "F",
+   "swimmerId": "douglass"
   }
  ],
  "results": [],
@@ -468,5 +634,5 @@
    "note": "Championnats du monde Masters."
   }
  ],
- "updatedAt": "2026-12-02"
+ "updatedAt": "2026-12-07"
 }
