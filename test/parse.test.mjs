@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { parseRecords, translateEvent, parseDate, parseTime } from '../scripts/parse.mjs';
+import { carryPrevious, parseRecords, translateEvent, parseDate, parseTime } from '../scripts/parse.mjs';
 
 assert.equal(translateEvent('100m butterfly', false), '100 m papillon');
 assert.equal(translateEvent('200 m individual medley', false), '200 m 4 nages');
@@ -31,3 +31,28 @@ assert.equal(recs[2].basin, 25);
 assert.throws(() => parseRecords('<table class="wikitable"></table>', { year: 2026 }), /Page inattendue/);
 assert.throws(() => parseRecords(html.replace('Australia', 'Atlantis'), { year: 2026 }), /Pays inconnu/);
 console.log('Tous les tests passent.');
+
+// Cas : nom de l'épreuve dans une cellule <th>, vieux record d'un pays inconnu (ignoré), pays inconnu en 2026 (refusé).
+const thRow = (e, t, n, c, d) => `<tr><th scope="row">${e}</th><td>${t}</td><td></td><td>${n}</td><td>${c}</td><td>${d}</td><td>M</td><td>P</td><td></td></tr>`;
+const html2 = [
+  table([thRow('50m freestyle', '20.88', 'Cameron McEvoy', 'Australia', '20 March 2026'), thRow('100m freestyle', '47.00', 'Someone', 'Atlantis', '1 January 2019')]),
+  table([row('50m freestyle', '23.19', 'Kate Douglass', 'United States', '15 August 2026')]),
+  table([row('4 × 100 m freestyle relay', '3:18.48', 'A (1);', 'United States', '2 August 2025')]),
+  table([row('200m individual medley', '1:46.98', 'Léon Marchand', 'France', '1 December 2026')]),
+  table([row('50m freestyle', '22.83', 'Gretchen Walsh', 'United States', '15 December 2024')]),
+  table([row('4 × 50 m freestyle relay', '1:27.26', 'A (1);', 'Italy', '4 December 2025')]),
+].join('');
+assert.equal(parseRecords(html2, { year: 2026, swimmers }).length, 3);
+assert.throws(() => parseRecords(html2.replace('Australia', 'Atlantis'), { year: 2026 }), /Pays inconnu/);
+console.log('Cas supplémentaires : OK.');
+
+// carryPrevious : ancienne marque déduite de la version de la veille.
+{
+  const b1 = [{ event: '100 m dos', basin: 25, gender: 'H', time: '48.00' }];
+  const n1 = [{ event: '100 m dos', basin: 25, gender: 'H', time: '47.50' }];
+  assert.equal(carryPrevious(n1, b1)[0].previous, '48.00');
+  const b2 = [{ event: '100 m dos', basin: 25, gender: 'H', time: '47.50', previous: '48.00' }];
+  assert.equal(carryPrevious(n1, b2)[0].previous, '48.00');
+  assert.equal(carryPrevious(n1, [])[0].previous, undefined);
+  console.log('carryPrevious : OK.');
+}
