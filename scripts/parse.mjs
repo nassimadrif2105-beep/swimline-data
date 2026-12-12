@@ -14,13 +14,8 @@ export const COUNTRIES = {
   Croatia: 'CRO', Denmark: 'DEN', France: 'FRA', Germany: 'GER', 'Great Britain': 'GBR', Hungary: 'HUN',
   Iceland: 'ISL', Italy: 'ITA', Japan: 'JPN', Lithuania: 'LTU', Netherlands: 'NED', 'New Zealand': 'NZL',
   Poland: 'POL', Romania: 'ROU', Russia: 'RUS', 'South Africa': 'RSA', 'South Korea': 'KOR', Spain: 'ESP',
-  Sweden: 'SWE', Switzerland: 'SUI', Tunisia: 'TUN', Turkey: 'TUR', Estonia: 'EST', Czechia: 'CZE',
-  'Czech Republic': 'CZE', Slovakia: 'SVK', Slovenia: 'SLO', Portugal: 'POR', Belgium: 'BEL', Israel: 'ISR',
-  Singapore: 'SGP', Thailand: 'THA', India: 'IND', Mexico: 'MEX', Argentina: 'ARG', Colombia: 'COL',
-  Venezuela: 'VEN', Cuba: 'CUB', Kazakhstan: 'KAZ', Uzbekistan: 'UZB', Bulgaria: 'BUL', Latvia: 'LAT',
-  Luxembourg: 'LUX', Moldova: 'MDA', Malta: 'MLT', Cyprus: 'CYP', 'United States': 'USA', Ukraine: 'UKR',
-  Zimbabwe: 'ZIM', Belarus: 'BLR', Serbia: 'SRB', Greece: 'GRE', Norway: 'NOR', Finland: 'FIN',
-  Ireland: 'IRL', 'Hong Kong': 'HKG',
+  Sweden: 'SWE', Switzerland: 'SUI', Tunisia: 'TUN', Turkey: 'TUR', Estonia: 'EST', Czechia: 'CZE', 'Czech Republic': 'CZE', Slovakia: 'SVK', Slovenia: 'SLO', Portugal: 'POR', Belgium: 'BEL', Israel: 'ISR', Singapore: 'SGP', Thailand: 'THA', India: 'IND', Mexico: 'MEX', Argentina: 'ARG', Colombia: 'COL', Venezuela: 'VEN', Cuba: 'CUB', Kazakhstan: 'KAZ', Uzbekistan: 'UZB', Bulgaria: 'BUL', Latvia: 'LAT', Luxembourg: 'LUX', Moldova: 'MDA', Malta: 'MLT', Cyprus: 'CYP', 'United States': 'USA', Ukraine: 'UKR', Zimbabwe: 'ZIM',
+  Belarus: 'BLR', Serbia: 'SRB', Greece: 'GRE', Norway: 'NOR', Finland: 'FIN', Ireland: 'IRL', 'Hong Kong': 'HKG',
 };
 
 const STROKES = [
@@ -63,7 +58,7 @@ function clean(s) {
 }
 
 function norm(s) {
-  return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  return s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 }
 
 /** Cherche un nageur déjà connu de l'application (même pays, même nom de famille). */
@@ -121,4 +116,21 @@ export function parseRecords(html, { year, swimmers = [] }) {
   out.sort((a, b) => a.date.localeCompare(b.date) || a.event.localeCompare(b.event));
   out.forEach((r, i) => { r.id = `rm-${r.date}-${i}`; });
   return out;
+}
+
+/**
+ * Ajoute « previous » (ancienne marque) à chaque record, à partir de la version d'hier :
+ * - même épreuve, même bassin, même catégorie, temps différent -> l'ancien temps devient « previous » ;
+ * - temps identique -> on garde le « previous » déjà connu.
+ * Rien n'est inventé : sans version d'hier, aucun « previous ».
+ */
+export function carryPrevious(records, before = []) {
+  const key = (r) => `${r.event}|${r.basin}|${r.gender}`;
+  const old = new Map(before.map((r) => [key(r), r]));
+  return records.map((r) => {
+    const o = old.get(key(r));
+    if (!o) return r;
+    if (o.time !== r.time) return { ...r, previous: o.time };
+    return o.previous ? { ...r, previous: o.previous } : r;
+  });
 }

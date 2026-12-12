@@ -1,7 +1,7 @@
 // Récupère la page Wikipédia, construit docs/v1/bundle (le fichier lu par l'application)
 // et refuse tout résultat suspect : dans ce cas le script échoue et l'ancien fichier reste en ligne.
 import { readFile, writeFile } from 'node:fs/promises';
-import { parseRecords } from './parse.mjs';
+import { carryPrevious, parseRecords } from './parse.mjs';
 
 const PAGE = 'List_of_world_records_in_swimming';
 const WIKI_URL = `https://en.wikipedia.org/w/api.php?action=parse&page=${PAGE}&prop=text&format=json&formatversion=2&redirects=1`;
@@ -18,7 +18,10 @@ const html = json?.parse?.text;
 if (typeof html !== 'string' || html.length < 5000) throw new Error('Réponse de Wikipédia vide ou trop courte.');
 
 const today = new Date().toISOString().slice(0, 10);
-const records = parseRecords(html, { year: Number(today.slice(0, 4)), swimmers: base.swimmers });
+const records = carryPrevious(
+  parseRecords(html, { year: Number(today.slice(0, 4)), swimmers: base.swimmers }),
+  previous?.records ?? [],
+);
 
 // Garde-fous.
 const prevCount = previous?.records?.length ?? 0;
