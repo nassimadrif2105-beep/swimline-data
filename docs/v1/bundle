@@ -525,6 +525,17 @@
    "basin": 25,
    "gender": "F",
    "swimmerId": "douglass"
+  },
+  {
+   "id": "rm-2026-12-19-39",
+   "date": "2026-12-19",
+   "event": "4×50 m nage libre",
+   "name": "États-Unis",
+   "country": "USA",
+   "time": "1:21.14",
+   "basin": 25,
+   "gender": "H",
+   "relayTeam": "Mathias"
   }
  ],
  "results": [],
@@ -634,5 +645,5 @@
    "note": "Championnats du monde Masters."
   }
  ],
- "updatedAt": "2026-12-07"
+ "updatedAt": "2026-12-25"
 }
